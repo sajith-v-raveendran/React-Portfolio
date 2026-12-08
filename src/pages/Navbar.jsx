@@ -1,8 +1,8 @@
 function Navbar(){
     return (
-        <div className="sticky top-0 z-50">
-            <nav className="sticky top-0 z-50 bg-gray-100/90 backdrop-blur-md">
-                <div className="flex justify-center gap-16 py-8">
+        <header className="sticky top-0 z-50 bg-gray-100/90 backdrop-blur-md">
+            <nav className="max-w-7xl mx-auto">
+                <div className="flex flex-wrap justify-center gap-4 sm:gap-8 md:gap-16 py-4 md:py-8">
 
                     <a href="#home" className="uppercase text-xs tracking-[6px] hover:text-pink-400 transition-colors" >
                         Home
@@ -21,7 +21,7 @@ function Navbar(){
                     </a>
                 </div>
             </nav>
-        </div>
+        </header>
     )
 }
 
