@@ -1,3 +1,6 @@
+import proj_1 from '../assets/proj-1.png';
+import proj_2 from '../assets/proj-2.png';
+import proj_3 from '../assets/proj-3.png';
 function Projects() {
     return (
         <div>
@@ -10,7 +13,7 @@ function Projects() {
                 <div className="space-y-20">
 
                     <div className="grid md:grid-cols-2 gap-10 items-center">
-                        <img src="./src/assets/proj-1.png" alt="Project 1" className="w-full shadow-md" />
+                        <img src={proj_1} alt="Project 1" className="w-full shadow-md" />
                         <div>
                             <h3 className="text-3xl font-semibold text-gray-700 mb-4">
                                 Project 1
@@ -32,11 +35,11 @@ function Projects() {
                                 interactive user experiences.
                             </p>
                         </div>
-                        <img src="./src/assets/proj-2.png" alt="Project 2" className="w-full shadow-md" />
+                        <img src={proj_2} alt="Project 2" className="w-full shadow-md" />
                     </div>
 
                     <div className="grid md:grid-cols-2 gap-10 items-center">
-                        <img src="./src/assets/proj-3.png" alt="Project 3" className="w-full shadow-md"/>
+                        <img src={proj_3} alt="Project 3" className="w-full shadow-md"/>
                         <div>
                             <h3 className="text-3xl font-semibold text-gray-700 mb-4">
                                 Project 3

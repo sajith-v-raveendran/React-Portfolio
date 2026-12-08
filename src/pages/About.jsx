@@ -1,3 +1,4 @@
+import about from '../assets/about.png';
 function About(){
     return (
         <div>
@@ -13,7 +14,7 @@ function About(){
                 </p>
 
                 <div className="grid md:grid-cols-2 gap-8 mt-12">
-                    <img src="./src/assets/about.png" alt="About" className="w-full shadow-md" />
+                    <img src={about} alt="About" className="w-full shadow-md" />
 
                     <div className="bg-pink-100 p-8 shadow-md">
                         <h3 className="text-xl font-bold text-gray-700">

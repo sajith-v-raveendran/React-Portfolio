@@ -1,3 +1,4 @@
+import profileImage from '../assets/profile.png';
 function Home(){
     return (
         <div>
@@ -27,7 +28,7 @@ function Home(){
                 </div>
 
                 <div>
-                    <img src="./src/assets/profile.png" alt="Profile" className="w-full h-screen object-cover"/>
+                    <img src={profileImage} alt="Profile" className="w-full h-screen object-cover"/>
                 </div>
             </section>
         </div>
